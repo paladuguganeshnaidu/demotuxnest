@@ -1,4 +1,4 @@
-# TuxNest Demo
+# Tuxnest Desktop Demo
 
 Production-ready demo site for TuxNest — deployed via GitHub Pages.
 
