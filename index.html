@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="alternate icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="alternate icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <title>Tuxnest Desktop — Premium Autonomous AI Agent Ecosystem</title>
@@ -37,31 +37,36 @@
     "description": "Autonomous desktop engineering agent for maximum work output. Production-grade code generation, multi-agent orchestration, and autonomous file editing."
   }
   </script>
+  <link rel="canonical" href="https://paladuguganeshnaidu.tech/demotuxnest/">
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  
+
   <header role="banner">
     <div class="container header-inner">
-      <a href="/" class="logo" aria-label="TuxNest Home">
+      <a href="/demotuxnest/" class="logo" aria-label="TuxNest Home">
         <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect width="32" height="32" rx="8" fill="currentColor"/>
           <path d="M8 12h16M8 16h12M8 20h8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
         </svg>
         <span>TuxNest</span>
       </a>
-      <nav role="navigation" aria-label="Main navigation">
-        <a href="#features" class="nav-link">Features</a>
-        <a href="#platforms" class="nav-link">Platforms</a>
-        <a href="#code" class="nav-link">Code Preview</a>
-        <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases" class="nav-link primary" target="_blank" rel="noopener noreferrer">Download</a>
-        <button class="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+      <button class="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
+      <nav id="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="/demotuxnest/#features" class="nav-link">Features</a>
+        <a href="/demotuxnest/#platforms" class="nav-link">Platforms</a>
+        <a href="/demotuxnest/#code" class="nav-link">Code Preview</a>
+        <a href="docs.html" class="nav-link">Documentation</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases" class="nav-link primary" target="_blank" rel="noopener noreferrer">Download</a>
+
       </nav>
     </div>
   </header>
@@ -70,10 +75,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-badge" aria-live="polite">
-          <span aria-hidden="true"></span>
+          <img src="mascot.webp" alt="" width="24" height="24">
           Version 1.0.0 — Production Ready
         </div>
-        <h1 id="hero-title">Tuxnest Desktop — Premium Autonomous AI Agent Ecosystem</h1>
+        <h1 id="hero-title">Tuxnest Desktop — <span>Premium Autonomous AI Agent Ecosystem</span></h1>
         <p class="lead">Local-first, hybrid-compute intelligence for developers who demand production-grade reliability. Orchestrate multi-agent workflows, generate code with surgical precision, and deploy at velocity.</p>
         <div class="hero-cta">
           <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
@@ -86,6 +91,10 @@
           </a>
           <a href="#features" class="btn btn-secondary">Explore Features</a>
         </div>
+        <a href="og-image.png" class="preview" aria-label="Open the full TuxNest Desktop screenshot">
+          <img src="og-image.png" alt="TuxNest Desktop with model selection and project controls" width="1536" height="816">
+          <span>View full screenshot</span>
+        </a>
         <div class="hero-stats" role="list" aria-label="Key statistics">
           <div class="stat" role="listitem">
             <div class="stat-value" aria-label="100% autonomous">100%</div>
@@ -101,6 +110,7 @@
           </div>
         </div>
       </div>
+      <aside class="release-note">This demo illustrates product features. Check the <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases">public release notes</a> for available builds. Some original links require repository access.</aside>
     </section>
 
     <section class="features" id="features" aria-labelledby="features-title">
@@ -175,6 +185,7 @@
             <p>Sandboxed execution, no network access by default, capability-based permissions. Your code and data stay private.</p>
           </article>
         </div>
+        <a class="more" href="features.html">Browse all features →</a>
       </div>
     </section>
 
@@ -224,6 +235,7 @@
             <span class="platform-badge">AppImage / Flatpak / .deb</span>
           </article>
         </div>
+        <a class="more" href="platforms.html">Compare platforms →</a>
       </div>
     </section>
 
@@ -234,14 +246,14 @@
           <h2 id="code-title">Code That Writes Code</h2>
           <p>Real example: TuxNest generating a REST API with validation, tests, and documentation.</p>
         </div>
-        <div class="code-window" role="img" aria-label="Code preview showing TypeScript REST API generation">
+        <div class="code-window" role="region" aria-label="Code preview showing TypeScript REST API generation">
           <div class="code-header">
             <span class="code-dot red" aria-hidden="true"></span>
             <span class="code-dot yellow" aria-hidden="true"></span>
             <span class="code-dot green" aria-hidden="true"></span>
             <span class="code-title">api.ts</span>
           </div>
-          <pre class="code-content"><code><span class="comment">// TuxNest generated: Production REST API with validation</span>
+          <pre class="code-content" tabindex="0"><code><span class="comment">// TuxNest generated: Production REST API with validation</span>
 <span class="keyword">import</span> { Router, Request, Response } <span class="keyword">from</span> <span class="string">'express'</span>;
 <span class="keyword">import</span> { z } <span class="keyword">from</span> <span class="string">'zod'</span>;
 
@@ -345,7 +357,7 @@ router.<span class="function">post</span>(<span class="string">'/users'</span>, 
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="/" class="logo" aria-label="TuxNest Home">
+          <a href="/demotuxnest/" class="logo" aria-label="TuxNest Home">
             <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <rect width="32" height="32" rx="8" fill="currentColor"/>
               <path d="M8 12h16M8 16h12M8 20h8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
@@ -399,19 +411,5 @@ router.<span class="function">post</span>(<span class="string">'/users'</span>, 
     </div>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    (function() {
-      const btn = document.querySelector('.mobile-menu-btn');
-      const nav = document.querySelector('nav');
-      if (btn && nav) {
-        btn.addEventListener('click', function() {
-          const expanded = btn.getAttribute('aria-expanded') === 'true';
-          btn.setAttribute('aria-expanded', !expanded);
-          nav.classList.toggle('open');
-        });
-      }
-    })();
-  </script>
 </body>
 </html>

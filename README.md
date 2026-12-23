@@ -23,6 +23,10 @@ Production-ready demo site for TuxNest — deployed via GitHub Pages.
 ```
 demotuxnest/
 ├── index.html          # Main homepage
+├── features.html, platforms.html  # Product details
+├── docs.html, about.html          # Guides and product links
+├── site.js             # Mobile navigation and copying the code example
+├── og-image.png        # TuxNest Desktop screenshot from tuxnest-websites
 ├── 404.html            # Custom 404 page
 ├── styles.css          # All styles
 ├── favicon.svg         # SVG favicon
@@ -35,6 +39,7 @@ demotuxnest/
 ```
 
 ## Local Development
+Use the `/demotuxnest/` path for GitHub Pages. The original platform claims and private repository links are preserved for this demo. The public release notes linked from the homepage and platform guide describe available test builds.
 ```bash
 # Serve locally with Node.js
 npx serve .

@@ -5,52 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tuxnest Desktop — Platforms</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-    <style>
-        :root {
-            --primary: #3b82f6;
-            --secondary: #1e40af;
-            --bg: #0f172a;
-            --surface: #1e293b;
-            --text: #f8fafc;
-            --muted: #94a3b8;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        header { padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-size: 24px; font-weight: 700; color: var(--primary); }
-        .nav-links a { color: var(--text); text-decoration: none; margin-left: 32px; transition: color 0.2s; }
-        .nav-links a:hover { color: var(--primary); }
-        .hero { padding: 80px 0; text-align: center; }
-        .hero h1 { font-size: 48px; margin-bottom: 24px; background: linear-gradient(135deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .platforms-grid { padding: 64px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; }
-        .platform-card { background: var(--surface); border-radius: 16px; padding: 32px; transition: transform 0.2s; border: 1px solid rgba(255,255,255,0.05); }
-        .platform-card:hover { transform: translateY(-4px); }
-        .platform-icon { width: 64px; height: 64px; margin-bottom: 24px; display: flex; align-items: center; justify-content: center; font-size: 32px; }
-        .platform-card h3 { font-size: 24px; margin-bottom: 16px; }
-        .platform-card p { color: var(--muted); font-size: 16px; margin-bottom: 16px; }
-        .platform-versions { list-style: none; padding: 0; }
-        .platform-versions li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 14px; color: var(--muted); }
-        .download-btn { display: inline-block; padding: 12px 24px; background: var(--primary); color: white; text-decoration: none; border-radius: 8px; margin-top: 16px; transition: background 0.2s; }
-        .download-btn:hover { background: var(--secondary); }
-        footer { padding: 32px 0; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; color: var(--muted); }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg">
+  <link rel="canonical" href="https://paladuguganeshnaidu.tech/demotuxnest/platforms.html">
+  <script src="site.js" defer></script>
 </head>
-<body>
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">Tuxnest Desktop</a>
-                <div class="nav-links">
-                    <a href="features.html">Features</a>
-                    <a href="platforms.html">Platforms</a>
-                    <a href="docs.html">Documentation</a>
-                    <a href="about.html">About</a>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body class="detail">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+  <header role="banner">
+    <div class="container header-inner">
+      <a href="/demotuxnest/" class="logo" aria-label="TuxNest Home">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="currentColor"/>
+          <path d="M8 12h16M8 16h12M8 20h8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span>Tuxnest Desktop</span>
+      </a>
+      <button class="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      <nav id="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="platforms.html" class="nav-link">Platforms</a>
+        <a href="/demotuxnest/#code" class="nav-link">Code Preview</a>
+        <a href="docs.html" class="nav-link">Documentation</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases" class="nav-link primary" target="_blank" rel="noopener noreferrer">Download</a>
+
+      </nav>
+    </div>
+  </header>
 
     <section class="hero">
         <div class="container">
@@ -59,7 +47,8 @@
         </div>
     </section>
 
-    <main class="container">
+    <main class="container" id="main-content">
+        <aside class="release-note">This demo illustrates product features. Check the <a href="https://github.com/paladuguganeshnaidu/tuxnestdesktop-releases">public release notes</a> for available builds. Some original links require repository access.</aside>
         <div class="platforms-grid">
             <!-- Windows -->
             <div class="platform-card">
