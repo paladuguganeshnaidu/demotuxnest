@@ -2,7 +2,7 @@
   "name": "TuxNest",
   "short_name": "TuxNest",
   "description": "Autonomous desktop engineering agent for maximum work output",
-  "start_url": "/",
+  "start_url": "/demotuxnest/",
   "display": "standalone",
   "background_color": "#0d0d14",
   "theme_color": "#00d4aa",
